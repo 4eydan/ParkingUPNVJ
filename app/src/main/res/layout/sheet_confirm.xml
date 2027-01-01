@@ -1,0 +1,9 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/v2_panel">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="22dp" android:orientation="vertical">
+    <View android:layout_width="42dp" android:layout_height="4dp" android:background="#C8D3E5" android:layout_gravity="center_horizontal"/>
+    <TextView android:id="@+id/confirmHeading" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:textSize="22sp" android:textColor="#102444" android:fontFamily="sans-serif-medium"/>
+    <TextView android:id="@+id/confirmMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textSize="16sp" android:textColor="#50627D"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/confirmAction" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:minHeight="60dp" app:cornerRadius="17dp" android:textAllCaps="false" app:backgroundTint="#1756DC"/>
+    <Button android:id="@+id/confirmCancel" style="@style/Widget.MaterialComponents.Button.TextButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:text="Batal" android:textAllCaps="false"/>
+  </LinearLayout>
+</ScrollView>

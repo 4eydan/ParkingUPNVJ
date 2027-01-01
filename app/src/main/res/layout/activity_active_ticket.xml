@@ -1,0 +1,44 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="0dp" android:layout_marginTop="0dp" android:background="#F3F6FC">
+  <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:layout_marginTop="0dp">
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvBackButton" android:text="←   Kembali" android:textSize="16sp" android:textColor="#1756DC" android:fontFamily="sans-serif-medium" android:layout_marginTop="0dp" android:minHeight="48dp" android:gravity="center_vertical" android:foreground="?attr/selectableItemBackground" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tiket aktif" android:textSize="28sp" android:textColor="#102444" android:fontFamily="sans-serif-medium" android:layout_marginTop="10dp" android:letterSpacing="-0.03" />
+      <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/ticketBody">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/pass_top" android:padding="22dp" android:layout_marginTop="18dp">
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PARKING UPNVJ     /     DEMO" android:textSize="12sp" android:textColor="#BDD3FF" android:fontFamily="sans-serif" android:layout_marginTop="0dp" android:letterSpacing="0.1" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvTicketId" android:text="—" android:textSize="29sp" android:textColor="#FFFFFF" android:fontFamily="sans-serif-medium" android:layout_marginTop="14dp" />
+          <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvGateLocation" android:text="—" android:textSize="17sp" android:textColor="#FFFFFF" android:fontFamily="sans-serif-medium" android:layout_marginTop="6dp" />
+          <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/v2_mint" android:paddingHorizontal="12dp" android:paddingVertical="5dp" android:text="●   AKTIF" android:textSize="13sp" android:textColor="#00664F" android:fontFamily="sans-serif" android:layout_marginTop="14dp" />
+        </LinearLayout>
+        <com.example.parkingupnvj.TicketSeam android:layout_width="match_parent" android:layout_height="26dp" android:background="#FFFFFF" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/pass_bottom" android:paddingHorizontal="20dp" android:paddingBottom="20dp" android:layout_marginTop="0dp" android:paddingTop="4dp">
+          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="0dp" android:layout_marginTop="14dp" android:gravity="center_vertical">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Nomor polisi" android:textSize="14sp" android:textColor="#50627D" android:fontFamily="sans-serif" android:layout_marginTop="0dp" android:layout_weight="1" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/ticketPlate" android:text="—" android:textSize="16sp" android:textColor="#102444" android:fontFamily="sans-serif-medium" android:layout_marginTop="0dp" android:layout_weight="1" android:gravity="end" />
+          </LinearLayout>
+          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="0dp" android:layout_marginTop="14dp" android:gravity="center_vertical">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Kendaraan" android:textSize="14sp" android:textColor="#50627D" android:fontFamily="sans-serif" android:layout_marginTop="0dp" android:layout_weight="1" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/tvVehicleType" android:text="—" android:textSize="16sp" android:textColor="#102444" android:fontFamily="sans-serif-medium" android:layout_marginTop="0dp" android:layout_weight="1" android:gravity="end" />
+          </LinearLayout>
+          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="0dp" android:layout_marginTop="14dp" android:gravity="center_vertical">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Jam masuk" android:textSize="14sp" android:textColor="#50627D" android:fontFamily="sans-serif" android:layout_marginTop="0dp" android:layout_weight="1" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/tvEntryTime" android:text="—" android:textSize="16sp" android:textColor="#102444" android:fontFamily="sans-serif-medium" android:layout_marginTop="0dp" android:layout_weight="1" android:gravity="end" />
+          </LinearLayout>
+          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="0dp" android:layout_marginTop="14dp" android:gravity="center_vertical">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Durasi parkir" android:textSize="14sp" android:textColor="#50627D" android:fontFamily="sans-serif" android:layout_marginTop="0dp" android:layout_weight="1" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/tvDuration" android:text="—" android:textSize="16sp" android:textColor="#102444" android:fontFamily="sans-serif-medium" android:layout_marginTop="0dp" android:layout_weight="1" android:gravity="end" />
+          </LinearLayout>
+          <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="0dp" android:layout_marginTop="14dp" android:gravity="center_vertical">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:text="Tarif simulasi" android:textSize="14sp" android:textColor="#50627D" android:fontFamily="sans-serif" android:layout_marginTop="0dp" android:layout_weight="1" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:id="@+id/tvCurrentCost" android:text="—" android:textSize="16sp" android:textColor="#102444" android:fontFamily="sans-serif-medium" android:layout_marginTop="0dp" android:layout_weight="1" android:gravity="end" />
+          </LinearLayout>
+        </LinearLayout>
+      </LinearLayout>
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pilih Keluar parkir untuk menutup tiket dan mengosongkan slot." android:textSize="15sp" android:textColor="#50627D" android:fontFamily="sans-serif" android:layout_marginTop="20dp" />
+      <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnReportIssue" android:text="Info pelaporan" android:textAllCaps="false" android:textSize="16sp" android:textColor="#1756DC" app:backgroundTint="#E4EDFF" app:cornerRadius="17dp" android:minHeight="60dp" android:layout_marginTop="14dp" android:stateListAnimator="@animator/tap_scale" />
+    </LinearLayout>
+  </ScrollView>
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:background="@drawable/v2_panel" android:padding="14dp" android:layout_marginTop="0dp" android:gravity="center_vertical">
+    <com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnExitParking" android:text="Keluar parkir" android:textAllCaps="false" android:textSize="16sp" android:textColor="#FFFFFF" app:backgroundTint="#1756DC" app:cornerRadius="17dp" android:minHeight="60dp" android:stateListAnimator="@animator/tap_scale" />
+  </LinearLayout>
+</LinearLayout>

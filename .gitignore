@@ -1,0 +1,20 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+
+# Local tooling and sensitive configuration
+.env
+.env.*
+keystore.properties
+secrets.properties
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+Thumbs.db
